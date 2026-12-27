@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sirvansh81-dev.github.io/taraz-roshan/sitemap.xml
